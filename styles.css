@@ -1,0 +1,210 @@
+:root {
+    --white: #ffffff;
+    --dark: #4e4c61;
+    --darkblue: #868db6;
+    --blue: #d6d6eb;
+}
+
+body {
+    background: var(--white);
+    display: flex;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Chilanka';
+    color: var(--dark);
+    text-shadow: 0 0 2px var(--blue);
+}
+
+img {
+    max-width: 100%;
+    border-style: none;
+}
+
+p {
+    margin: 5px;
+    font-size: 16px;
+}
+
+a {
+    color: #a8acd8;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--blue);
+    font-weight: normal;
+    font-style: italic;
+}
+
+b {
+    font-weight: bold;
+    color: var(--darkblue);
+}
+
+h1 {
+    color: var(--darkblue);
+    font-size: 22px;
+}
+
+h2 {
+    color: #bec7df;
+    font-size: 19px;
+    font-weight: normal;
+}
+
+.container {
+    display: grid;
+    grid-template-areas:
+        "header header header"
+        "side main sidetwo"
+        "footer footer footer";
+    grid-template-columns: 150px 500px 150px;
+    border-style: none;
+}
+
+.header {
+    grid-area: header;
+    border-style: none;
+}
+
+.side {
+    grid-area: side;
+    border-style: none;
+}
+
+.side img {
+    width: 270px;
+    height: auto;
+    position: absolute;
+    z-index: 1;
+    overflow: visible;
+}
+
+.main {
+    grid-area: main;
+    max-height: 550px;
+    overflow: hidden;
+    padding: 10px;
+    background-image: url("images/mainbg.gif");
+    background-repeat: no-repeat;
+    background-size: 500px 550px;
+    border-style: solid;
+    border-image: url("images/bordermain.gif") 30%;
+    border-width: 20px;
+}
+
+.main img {
+    padding: 10px;
+}
+
+.submain {
+    width: 350px;
+    height: 250px;
+    overflow: scroll;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: var(--white);
+    border-style: solid;
+    border-image: url("images/bordersubmain.png") 30% repeat;
+    border-width: 15px;
+}
+
+.submain p {
+    text-align: justify;
+}
+
+.speech {
+    width: 250px;
+    height: 70px;
+    overflow: hidden;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: rgba(250, 251, 255, 0.5);
+    border-style: solid;
+    border-image: url("images/borderspeech.png") 30% repeat;
+    border-width: 15px;
+}
+
+.speechbox {
+    width: 250px;
+    height: 45px;
+    overflow: scroll;
+    text-align-last: left;
+}
+
+.sidetwo {
+    grid-area: sidetwo;
+    border-style: none;
+}
+
+.sidebar {
+    width: 120px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 10px;
+    background-color: var(--white);
+    border-style: solid;
+    border-width: 2px;
+    border-color: var(--darkblue);
+    border-radius: 8px;
+}
+
+.sidemenu {
+    width: 115px;
+    height: 35px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #ecedff;
+    text-align: center;
+    font-weight: bold;
+    border-style: solid;
+    border-color: var(--blue);
+    border-width: 2px;
+    border-radius: 5px;
+}
+
+.sidebutton {
+    width: 115px;
+    height: 25px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.footer {
+    grid-area: footer;
+    margin: 10px;
+    border-style: none;
+    font-size: 12px;
+    text-align: center;
+}
+
+.center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+}
+
+.zoomy {
+  animation: zoomInOut 1s ease infinite;
+}
+
+@keyframes zoomInOut {
+  0% {
+    scale: 100%;
+  }
+  50% {
+    scale: 150%;
+  }
+  100% {
+    scale: 100%;
+  }
+}
